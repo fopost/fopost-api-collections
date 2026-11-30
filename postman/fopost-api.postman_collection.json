@@ -13237,6 +13237,14 @@
                 "whatsapp",
                 "templates"
               ],
+              "query": [
+                {
+                  "key": "after",
+                  "value": "",
+                  "description": "`meta.next_cursor` from the previous page",
+                  "disabled": true
+                }
+              ],
               "variable": [
                 {
                   "key": "id",
@@ -14009,6 +14017,14 @@
                 ":id",
                 "whatsapp",
                 "block"
+              ],
+              "query": [
+                {
+                  "key": "after",
+                  "value": "",
+                  "description": "`meta.next_cursor` from the previous page",
+                  "disabled": true
+                }
               ],
               "variable": [
                 {
